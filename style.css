@@ -1,0 +1,153 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 2rem;
+  background: #efe7d2;
+  color: #221b12;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #fbf5e6;
+  border: 1px solid #8b7355;
+  padding: 1.5rem;
+  box-shadow: 0 0 18px rgba(60, 40, 20, 0.18);
+}
+
+h1 {
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  border-bottom: 3px double #6f5433;
+  padding-bottom: 0.4rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 0.75rem;
+  box-sizing: border-box;
+  background: #fffaf0;
+  border: 1px solid #8b7355;
+}
+
+.controls,
+.buttons,
+section {
+  margin-bottom: 1rem;
+}
+
+button {
+  padding: 0.4rem 0.8rem;
+  margin-right: 0.4rem;
+  cursor: pointer;
+  background: #e4d5b7;
+  border: 1px solid #6f5433;
+}
+
+button:hover {
+  background: #d8c39b;
+}
+
+.warning {
+  background: #fff3cd;
+  border: 1px solid #b38b35;
+  padding: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffaf0;
+  border: 2px solid #6f5433;
+}
+
+th,
+td {
+  border: 1px solid #8b7355;
+  padding: 0.55rem;
+  vertical-align: top;
+}
+
+th {
+  background: #d8c39b;
+  text-align: left;
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+
+.op {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  width: 4rem;
+  color: #3b2414;
+}
+
+.card-id {
+  width: 4rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.unavailable td {
+  color: #8f8a80;
+}
+
+/* Keep OPS prominent even when event text is unavailable */
+.unavailable .op {
+  color: #3b2414;
+}
+
+/* Keep card ID readable too */
+.unavailable .card-id {
+  color: #3b2414;
+}
+
+@media print {
+  body {
+    background: white;
+    margin: 0.5cm;
+  }
+
+  main {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    background: white;
+  }
+
+  .controls,
+  textarea,
+  label[for="input-text"],
+  .buttons,
+  #warnings {
+    display: none;
+  }
+
+  table {
+    font-size: 10pt;
+    background: white;
+  }
+
+  th,
+  td {
+    border: 1px solid #777;
+  }
+
+  th {
+    background: #eee;
+  }
+}

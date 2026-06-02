@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For The People Card Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>For The People Card Helper</h1>
+
+    <section class="controls">
+      <label for="side-select">Side</label>
+      <select id="side-select">
+        <option value="">Choose side</option>
+        <option value="union">Union</option>
+        <option value="confederate">Confederate</option>
+      </select>
+    </section>
+
+    <section>
+      <label for="input-text">Paste card text</label>
+      <textarea id="input-text" placeholder="Paste text containing #45, #101, etc."></textarea>
+    </section>
+
+    <section class="buttons">
+      <button id="process-button">Show cards</button>
+      <button id="clear-button">Clear</button>
+      <button onclick="window.print()">Print</button>
+    </section>
+
+    <section id="warnings"></section>
+
+    <section id="output"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
