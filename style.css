@@ -103,7 +103,7 @@ th {
 }
 
 .unavailable td {
-  color: #8f8a80;
+  color: #FF7074;
 }
 
 /* Keep OPS prominent even when event text is unavailable */
